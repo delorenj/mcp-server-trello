@@ -1,0 +1,7 @@
+# Lifecycle declaration. Owner-edited: agents propose a mode change in a ticket, never edit this file.
+# develop is the default: building, no finish line declared, no PM pass runs.
+# Other modes: launch (race a finish line), polish (15-minute QA passes), live (in production, people buy/use it).
+# Readers: flume launch|mode, Krebs, the pj status line, Holocene Products and Live. Docs: flume docs/project-modes.md.
+mode: develop
+declared: 2026-11-29
+source: "pj migrate lifecycle.declaration: explicit default; no declaration had been committed"
